@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="부산대학교 기계공학부 송한규의 포트폴리오. 기계 설계, 임베디드 제어, 컴퓨터 비전과 웹 개발 프로젝트를 소개합니다.">
+  <meta name="color-scheme" content="light dark">
+  <title>송한규 · 기계공학 포트폴리오</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./print.css" media="print">
+  <script>
+    try {
+      if (localStorage.getItem('shg-theme') === 'dark') document.documentElement.dataset.theme = 'dark';
+      if (localStorage.getItem('shg-lang') === 'en') document.documentElement.lang = 'en';
+    } catch {}
+  </script>
+  <script src="./content.js" defer></script>
+  <script src="./assets/models/berthguard.js" defer></script>
+  <script src="./viewer.js" defer></script>
+  <script src="./berthguard.js" defer></script>
+  <script src="./main.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#projects" data-en="Skip to projects">프로젝트로 건너뛰기</a>
+  <header id="header">
+    <div class="wrap bar">
+      <a class="brand" href="#home" data-en="Hangyu Song’s Portfolio">송한규의 포트폴리오</a>
+      <nav id="nav" aria-label="메인 메뉴" data-label="Navigation">
+        <a href="#contact" aria-current="location">CONTACT</a>
+        <a href="#projects" data-en="Projects">프로젝트</a>
+        <a href="#activities" data-en="Awards &amp; Activity">수상 및 활동</a>
+        <a href="#coursework" data-en="Coursework" hidden>수강 과목</a>
+      </nav>
+      <div class="tools">
+        <button id="theme" class="icon-btn" type="button" aria-label="다크 모드" data-label="Dark mode" aria-pressed="false">
+          <span data-icon="moon"></span><span data-icon="sun"></span>
+        </button>
+        <span class="separator"></span>
+        <button id="language" type="button" aria-label="Switch to English" data-label="한국어로 전환">
+          <span data-icon="globe"></span><span data-en="KO">EN</span>
+        </button>
+        <button id="menu" class="icon-btn" aria-controls="nav" aria-expanded="false" aria-label="메뉴" data-label="Menu" type="button">
+          <span data-icon="menu"></span><span data-icon="close"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section id="home" aria-labelledby="intro-heading">
+      <div id="contact" class="wrap intro">
+        <div class="bio">
+          <div class="profile">
+            <img class="portrait" src="./assets/portrait.jpg" width="413" height="531" alt="송한규" data-en-alt="Hangyu Song">
+            <div class="identity">
+              <h1 id="intro-heading"><span data-en="I’m Hangyu Song, a fourth-year mechanical engineering student">부산대학교 기계공학부</span> <span data-en="at Pusan National University.">4학년 송한규입니다.</span></h1>
+              <address>
+                <a class="profile-link" href="mailto:songhan@pusan.ac.kr"><span data-icon="mail"></span>songhan@pusan.ac.kr</a>
+              </address>
+            </div>
+          </div>
+          <p class="lead" data-en="Here are some projects I worked on at university and web apps I built on my own.">학교에서 만든 작품과 개인적으로 개발한 웹앱을 모았습니다.</p>
+          <div class="actions">
+            <a class="btn primary" href="#projects"><span data-en="View projects">프로젝트 보기</span><span data-icon="down"></span></a>
+            <a class="btn outline" href="https://github.com/songhan55" target="_blank" rel="noopener noreferrer"><span data-icon="github"></span><span>GitHub</span><span data-icon="external"></span></a>
+            <button type="button" class="btn" id="print" aria-label="인쇄 또는 PDF 저장" data-label="Print or save as PDF"><span data-icon="print"></span><span data-en="Print / Save PDF">인쇄 · PDF 저장</span><span class="short-label">PDF</span></button>
+          </div>
+        </div>
+        <div class="draft" aria-hidden="true">
+          <img src="./assets/arm.png" width="1536" height="1024" alt="" fetchpriority="high">
+        </div>
+      </div>
+    </section>
+    <section id="projects" class="wrap section" aria-labelledby="project-heading">
+      <div class="section-row">
+        <h2 id="project-heading" data-en="Featured projects">주요 프로젝트</h2>
+        <div id="filters" class="filters" role="group" aria-label="프로젝트 분야" data-label="Project categories"></div>
+      </div>
+      <div class="sr" role="status" id="result"></div>
+      <div id="gallery" class="cards"></div>
+      <section id="other-projects" aria-labelledby="other-heading">
+        <h2 id="other-heading" data-en="Other projects">그 외 프로젝트</h2>
+        <div id="other-gallery" class="cards"></div>
+      </section>
+      <noscript>프로젝트와 3D 모델을 보려면 JavaScript를 켜 주세요. <a href="https://github.com/songhan55?tab=repositories">GitHub에서 보기</a></noscript>
+    </section>
+    <section id="activities" class="section" aria-labelledby="activity-heading">
+      <div class="wrap split">
+        <div>
+          <h2 id="activity-heading" data-en="Awards &amp; Activity">수상 및 활동</h2>
+          <p class="subtext" data-en="Competition results and project milestones.">수상작과 프로젝트별 주요 작업을 모았습니다.</p>
+        </div>
+        <div class="entries" id="entries"></div>
+      </div>
+    </section>
+    <section id="coursework" class="wrap section" aria-labelledby="course-heading" hidden>
+      <div class="section-row">
+        <h2 id="course-heading" data-en="Coursework">수강 과목</h2>
+        <div id="course-filters" class="filters" role="group" aria-label="전공 과목 구분" data-label="Course categories"></div>
+      </div>
+      <div class="sr" role="status" id="course-result"></div>
+      <div id="course-groups"></div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap bar">
+      <span>© 2026 Hangyu Song</span>
+      <a href="#home"><span data-en="Back to top">맨 위로</span><span data-icon="up"></span></a>
+    </div>
+  </footer>
+  <dialog id="detail" aria-labelledby="detail-heading">
+    <div class="dialog-bar">
+      <span class="type-label" id="detail-type"></span>
+      <button id="dismiss" class="icon-btn" autofocus aria-label="닫기" data-label="Close"><span data-icon="close"></span></button>
+    </div>
+    <article id="article"></article>
+  </dialog>
+</body>
+</html>
