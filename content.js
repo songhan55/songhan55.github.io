@@ -109,7 +109,7 @@ const portfolio = {
       file: 'tree/main/kinetic_realtime_system/model', fileName: ['설계 파일', 'CAD files']
     },
     {
-      id: 'berthguard', date: '2026.11',
+      id: 'berthguard', date: '2026.11', repo: 'berthguard',
       title: ['BerthGuard · 선박 접안', 'BerthGuard'],
       fullTitle: ['BerthGuard · 선박 접안 시뮬레이션', 'BerthGuard · Ship Berthing Simulation'],
       type: ['해양 모빌리티 · 팀 프로젝트', 'Marine mobility · Team project'],
@@ -132,10 +132,11 @@ const portfolio = {
         [['접안각에 따라 달라지는 위치', 'How the angle changes the contact point'], ['관공선 모델에서 접안각을 −7.5°에서 +7.5°로 바꾸자 P가 선체 중앙을 기준으로 선수 쪽 5.4 m 지점에서 선미 쪽 17.9 m 지점으로 옮겨갔습니다. 이 위치는 선체의 모양과 자세로 계산한 값입니다.', 'Changing the government vessel’s angle from −7.5° to +7.5° shifted P from 5.4 m forward of midship to 17.9 m aft. These positions come from the shape and orientation of the model.']],
         [['완충재를 어디에 놓을까?', 'Where should the fender go?'], ['선박과 부두 사이에서 충격을 흡수하는 완충재를 방현재라고 합니다. 미르아띠 팀은 선박이 부두에 닿기 전에 무인운반차(AGV)로 방현재를 예상 접촉점에 맞춰 옮기는 시스템을 제안했습니다.', 'Fenders absorb impacts between ships and the quay. Our team, Miratti, proposed using automated guided vehicles to move fenders into position before the ship reaches the quay.']]
       ],
-      contactStudy: true
+      contactStudy: true,
+      file: 'blob/main/src/contact-wave-deck.js', fileName: ['접촉점 계산 코드', 'Contact point code']
     },
     {
-      id: 'mooncare', date: '2026.12',
+      id: 'mooncare', date: '2026.12', repo: 'mooncare',
       title: ['MoonCare · 부산 심야약국', 'MoonCare · Busan'],
       fullTitle: ['MoonCare · 부산 심야약국 찾기와 다국어 증상 카드', 'MoonCare · Night Pharmacies and Multilingual Symptom Cards'],
       type: ['모바일 웹앱 · PNU AI+X VIBETHON', 'Mobile web app · PNU AI+X VIBETHON'],
@@ -174,7 +175,8 @@ const portfolio = {
         [['밤에 약국을 찾는 여행자', 'Finding a pharmacy at night'], ['부산에 온 외국인 여행자가 밤에 약국을 찾고, 한국어를 몰라도 약사에게 증상을 설명할 수 있도록 MoonCare를 기획했습니다. 화면 구성부터 Google Apps Script로 웹앱을 개발하고 구글 시트를 연동하는 일까지 전반을 맡았습니다.', 'I planned MoonCare for visitors to Busan who need to find a pharmacy at night and explain their symptoms in Korean. I designed the screens, built the web app in Google Apps Script and connected it to Google Sheets.']],
         [['주소는 있지만 좌표가 없을 때', 'Working with addresses but no coordinates'], ['대회에서 받은 공공심야약국 19곳의 목록에는 주소와 전화번호가 있었지만 약국별 좌표는 없었습니다. 그래서 현재 위치에서 각 구·군 중심까지의 직선거리로 지역을 정렬했습니다. 원하는 지역을 고르면 약국 주소를 지도에서 찾거나 전화로 영업 여부를 확인할 수 있습니다.', 'The competition dataset listed 19 public night pharmacies with street addresses and phone numbers but no coordinates. I sorted districts by straight-line distance to their centers. Users can look up each address on a map or call to check opening hours.']],
         [['약사에게 건네는 화면', 'A screen to show the pharmacist'], ['한국어, 영어, 일본어, 중국어 간체로 증상 카드 12개를 만들었습니다. 영어로 Headache와 Nausea를 고르면 ‘머리가 아파요’와 ‘속이 메스꺼워요’가 크게 표시됩니다. 같은 증상은 언어가 달라도 하나의 ID로 관리해 언어를 바꿔도 선택이 유지됩니다.', 'I created 12 symptom cards in Korean, English, Japanese and Simplified Chinese. Choosing Headache and Nausea displays the corresponding Korean sentences in large type. Each symptom has one ID across all four languages, so switching languages preserves the selection.']]
-      ]
+      ],
+      file: 'tree/main/src', fileName: ['웹앱 소스', 'Web app source']
     },
     {
       id: 'rain', date: '2026.08 – 09', repo: 'rain_monitoring',

@@ -453,6 +453,7 @@ figcaption { margin: 9px 0 0; font-size: 14px; color: var(--muted); text-align: 
   .draft { width: 92%; }
 }
 @media (max-width: 440px) {
+  #article .actions .btn { flex: 1 0 auto; padding-inline: 10px; gap: 6px; font-size: 14px; }
   html[lang=en] #filters button { min-width: 22%; }
 }
 @media (max-width: 405px) {
