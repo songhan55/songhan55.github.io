@@ -46,7 +46,7 @@ const portfolio = {
   ],
   projects: [
     {
-      id: 'robotic-ct', date: '2026.09 – 12',
+      id: 'robotic-ct', date: '2026.09 – 12', repo: 'robotic-ct',
       title: ['로보틱 CT 장애물 회피', 'Robotic CT Obstacle Avoidance'],
       fullTitle: ['장애물 인식 및 회피를 고려한 로보틱 CT 스캐닝', 'Robotic CT Scanning with Obstacle Detection and Avoidance'],
       type: ['로봇 제어 · 팀 프로젝트', 'Robotics · Team project'],
@@ -68,7 +68,8 @@ const portfolio = {
         [['우회 경로를 고르는 기준', 'Choosing a detour'], ['장애물 아래로 지날 때는 그리퍼와 바닥 사이의 여유가 작아 경로를 찾는 데 시간이 걸렸습니다. 저는 RRT-Connect를 도입해 원래 경로 양쪽에서 우회 후보를 찾고, 이동 거리가 비슷하면 그리퍼가 평균적으로 더 높게 지나가는 경로를 우선하도록 했습니다.', 'Little clearance between the gripper and the work surface made it slow to find a path underneath an obstacle. I introduced RRT-Connect to search both sides of the original path. For routes of similar length, I favored the one with the greater average gripper height.']],
         [['실물 연동과 이동 중 떨림 개선', 'Connecting the arm and reducing vibration'], ['VS Code에서 AI 코딩 도구를 활용해 MuJoCo 디지털 트윈을 구현하고 웹 제어 화면을 실제 로봇팔과 연동했습니다. 로봇팔이 한 자세에서 다음 자세로 이동할 때 떨림이 심했습니다. 같은 동작을 반복하며 서보모터의 PID 게인을 조정해 진동을 줄였습니다. 결과보고서와 발표 자료도 작성했습니다.', 'I used AI coding tools in VS Code to build the MuJoCo digital twin and connected the web controls to the physical arm. The arm shook as it moved between poses. I tuned the servo PID gains over repeated runs to reduce the vibration. I also prepared the report and presentation.']],
         [['실물 시험 결과', 'Physical test results'], ['팀은 정상 이동, 이동 중 경로 차단, 재보정 후 적층 장애물 조건에서 각각 3회씩 시험했습니다. 9회 모두 다섯 관절이 목표 각도의 ±1° 이내에 도달했습니다. 목표 지점에 장애물을 둔 시험 3회에서는 매번 10초 동안 정지 상태를 유지했습니다.', 'We ran three trials each with a clear path, an obstacle introduced during motion, and stacked obstacles after recalibration. All five joints finished within ±1° of their targets in all nine runs. With the target occupied, the arm held still for 10 seconds in all three trials.']]
-      ]
+      ],
+      file: 'blob/main/planner.py', fileName: ['경로 계획 코드', 'Path planning code']
     },
     {
       id: 'kinetic', date: '2026.08 – 09', repo: 'kinetic-art-tech',
